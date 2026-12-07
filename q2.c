@@ -270,6 +270,8 @@ int main(void)
 		
 		printf("order id: %d has higher price\n", array[high_index].orderID);
 		printf("difference: %f", fabs(o1.price - o2.price));
+		
+		free(array);
 	}
 
 
