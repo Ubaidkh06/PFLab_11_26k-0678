@@ -27,7 +27,7 @@ int main(void)
 	{
 		printf("1) Enter a new customer\n");
 		printf("2) Display day summary\n");
-		
+		printf("3) Exit\n");
 		printf("Select option: ");
 		scanf("%d", &option);
 		
@@ -47,6 +47,14 @@ int main(void)
 			
 			case 2:
 				displaySummary(array, count);
+				break;
+			
+			case 3:
+				exit = 1;
+				break;
+			
+			default:
+				printf("enter correct option\n");
 		}
 	}
 	while (exit == 0);
